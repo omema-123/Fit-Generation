@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="See inside Fit Generation Gym - Modern equipment, clean facilities, and members achieving their fitness goals in North Karachi">
+    <title>Gallery | Fit Generation Gym</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-dumbbell"></i>
+                FIT<span>GENERATION</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="tel:03198413374" class="btn btn-outline"><i class="fas fa-phone"></i> Call Now</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+        <h1>Inside Fit Generation</h1>
+        <p>Take a virtual tour of our facility, equipment, and community</p>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section style="padding-top: 2rem;">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="equipment">Equipment</button>
+                <button class="filter-btn" data-filter="training">Training</button>
+                <button class="filter-btn" data-filter="facility">Facility</button>
+                <button class="filter-btn" data-filter="community">Community</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section>
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Equipment Images -->
+                <div class="gallery-item fade-in" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Modern Gym Equipment" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Equipment</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600" alt="Free Weights Section" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Free Weights Zone</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="equipment">
+                    <img src="https://images.pexels.com/photos/34761566/pexels-photo-34761566.jpeg" alt="Cardio Machines" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Cardio Area</h4>
+                    </div>
+                </div>
+                
+                <!-- Training Images -->
+                <div class="gallery-item fade-in" data-category="training">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600" alt="Personal Training Session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Personal Training</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="training">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600" alt="Group Fitness Class" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Group Classes</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="training">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600" alt="Strength Training" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Strength Sessions</h4>
+                    </div>
+                </div>
+                
+                <!-- Facility Images -->
+                <div class="gallery-item fade-in" data-category="facility">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600" alt="Clean Locker Rooms" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Locker Rooms</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="facility">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600" alt="Gym Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Spacious Interior</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="facility">
+                    <img src="https://images.pexels.com/photos/7031709/pexels-photo-7031709.jpeg" alt="Reception Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Welcome Area</h4>
+                    </div>
+                </div>
+                
+                <!-- Community Images -->
+                <div class="gallery-item fade-in" data-category="community">
+                    <img src="https://images.pexels.com/photos/6455895/pexels-photo-6455895.jpeg" alt="Members Training Together" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Our Community</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="community">
+                    <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600" alt="Success Story" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Transformations</h4>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="community">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600" alt="Motivational Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Positive Vibes</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>📸 Want to See More? Visit Us in Person!</h2>
+            <p>Photos don't do us justice. Come experience the Fit Generation energy firsthand.</p>
+            <a href="contact.html" class="btn btn-large"><i class="fas fa-map-marker-alt"></i> Get Directions</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Same footer as index.html -->
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    FIT<span>GENERATION</span>
+                </a>
+                <p>North Karachi's premier fitness destination. Train hard, stay strong, transform your life.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Strength Training</a></li>
+                    <li><a href="services.html">Weight Loss Programs</a></li>
+                    <li><a href="services.html">Personal Training</a></li>
+                    <li><a href="services.html">Cardio Training</a></li>
+                    <li><a href="services.html">Muscle Building</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> B-151, Sector 11A, North Karachi</p>
+                <p><i class="fas fa-phone"></i> <a href="tel:03198413374">0319-8413374</a></p>
+                <p><i class="fas fa-clock"></i> Mon-Sun: 6AM - 11PM</p>
+                <p><i class="fas fa-envelope"></i> info@fitgeneration.pk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Fit Generation. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color:#ff3333"></i> for Karachi</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923198413374" class="btn-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>
